@@ -37,7 +37,7 @@ Tenho como foco a qualidade de código, a eficiência das soluções e a geraç�
   <img src="https://skillicons.dev/icons?i=ts,js,python,go,php,java" alt="Linguagens de programação"/>
 </p>
 
-TypeScript • JavaScript • Python • Go (Golang) • PHP • SQL • Conhecimentos em Java
+TypeScript • JavaScript • Python • Go (Golang) • PHP • SQL • Java
 
 ### Backend
 
